@@ -36,7 +36,6 @@ The prediction is displayed instantly through a user-friendly Streamlit web appl
 ```text
 Health_Care_Premium/
 │
-|--- Data
 |
 ├── artifacts/
 │   ├── model_rest.pkl
@@ -45,8 +44,11 @@ Health_Care_Premium/
 │   └── scaler_young.pkl
 │
 ├── notebooks/
-│   ├── ml_premium_prediction_rest.ipynb
-│   └── ml_premium_prediction_young.ipynb
+│   ├── data_segmentation.ipynb
+│   |── ml_premium_prediction_rest_with_gr.ipynb
+|   |── ml_premium_prediction_rest.ipynb
+|   |── ml_premium_prediction_young_with_gr.ipynb
+|   └── ml_premium_prediction.ipynb
 │
 ├── app.py
 ├── prediction_helper.py
